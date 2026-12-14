@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'">
+  <style>
+    :root { color-scheme: light dark; }
+    body { margin: 0; height: 100vh; display: flex; align-items: center; justify-content: center; gap: 14px;
+           font: 15px system-ui, sans-serif; border: 1px solid #8888; box-sizing: border-box; overflow: hidden; }
+    #char { font-size: 28px; min-width: 32px; }
+  </style>
+</head>
+<body>
+  <span id="code"></span><span id="char"></span>
+  <script src="overlay.js"></script>
+</body>
+</html>

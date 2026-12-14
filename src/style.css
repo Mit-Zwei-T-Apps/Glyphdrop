@@ -1,0 +1,11 @@
+:root { color-scheme: light dark; font-family: system-ui, sans-serif; }
+body { margin: 20px 24px; font-size: 14px; }
+h1 { margin: 0 0 4px; font-size: 22px; }
+section { margin: 16px 0; display: grid; gap: 8px; }
+label { font-weight: 600; }
+label.check { font-weight: 400; display: flex; gap: 8px; align-items: center; }
+.row { display: flex; gap: 12px; align-items: center; }
+kbd { border: 1px solid #8888; border-bottom-width: 3px; border-radius: 6px; padding: 4px 12px; }
+button, select, input[type=text] { font: inherit; padding: 5px 8px; }
+small { opacity: .7; }
+#error { color: #e5484d; font-weight: 600; }

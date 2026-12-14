@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'">
+  <title>Glyphdrop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Glyphdrop</h1>
+  <small>More Than Your Keys</small>
+  <p data-t="intro"></p>
+  <p id="error" hidden></p>
+
+  <section>
+    <label data-t="activation"></label>
+    <div class="row"><kbd id="keys"></kbd><button id="change" data-t="change"></button></div>
+    <small id="recording" data-t="recording" hidden></small>
+  </section>
+
+  <section>
+    <label class="check"><input type="checkbox" id="topRow"><span data-t="topRow"></span></label>
+    <label class="check"><input type="checkbox" id="preview"><span data-t="preview"></span></label>
+    <label class="check"><input type="checkbox" id="autostart"><span data-t="autostart"></span></label>
+  </section>
+
+  <section>
+    <label data-t="base"></label>
+    <select id="base"><option value="16" data-t="hex"></option><option value="10" data-t="dec"></option></select>
+    <label data-t="language"></label>
+    <select id="language"><option value="en">English</option><option value="de">Deutsch</option></select>
+  </section>
+
+  <section>
+    <label data-t="test"></label>
+    <input type="text" id="test">
+  </section>
+
+  <small data-t="saved"></small>
+  <script src="renderer.js"></script>
+</body>
+</html>

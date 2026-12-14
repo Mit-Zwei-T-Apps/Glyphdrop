@@ -1,0 +1,56 @@
+{
+  "name": "glyphdrop",
+  "version": "1.0.0",
+  "description": "Glyphdrop: More Than Your Keys",
+  "author": {
+    "name": "Matteo Mit Zwei T",
+    "email": "MatteoMitZweiT-official@users.noreply.github.com"
+  },
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test test/engine.test.js",
+    "dist": "electron-builder --publish never"
+  },
+  "dependencies": {
+    "koffi": "2.16.4"
+  },
+  "devDependencies": {
+    "electron": "33.2.0",
+    "electron-builder": "25.1.8"
+  },
+  "build": {
+    "appId": "de.mitzweit.glyphdrop",
+    "productName": "Glyphdrop",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "asarUnpack": [
+      "node_modules/koffi/**"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true
+    },
+    "mac": {
+      "target": "dmg",
+      "category": "public.app-category.utilities",
+      "identity": null
+    },
+    "linux": {
+      "target": [
+        "AppImage",
+        "deb",
+        "rpm"
+      ],
+      "category": "Utility",
+      "maintainer": "Matteo Mit Zwei T <MatteoMitZweiT-official@users.noreply.github.com>"
+    },
+    "copyright": "Matteo Mit Zwei T"
+  },
+  "homepage": "https://github.com/Mit-Zwei-T-Apps/Glyphdrop"
+}
